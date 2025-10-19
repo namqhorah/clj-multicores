@@ -1,0 +1,35 @@
+# Clojure
+target/
+classes/
+checkouts/
+pom.xml
+pom.xml.asc
+*.jar
+*.class
+/.lein-*
+/.nrepl-port
+/.nrepl-history
+.hgignore
+.hg/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# REPL
+.cpcache/
+.clj-kondo/
+.lsp/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+.cache/
